@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Crypto Analyzer (CLI)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["crypto_analyzer.py"],
+      "port": null
+    },
+    {
+      "name": "Dashboard Viewer (HTTP)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8080"],
+      "port": 8080
+    }
+  ]
+}
